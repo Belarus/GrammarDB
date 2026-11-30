@@ -758,15 +758,12 @@
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsbm1984">кабардзі+нец</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">кабардзі+нца</Form>
             <Form tag="DS" slouniki="nazounik2008,sbm2012">кабардзі+нцу</Form>
-            <Form tag="AS" type="nonstandard">кабардзінец</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">кабардзі+нца</Form>
             <Form tag="IS" slouniki="nazounik2008">кабардзі+нцам</Form>
-            <Form tag="LS" type="nonstandard">кабардзінцы</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">кабардзі+нцу</Form>
             <Form tag="NP" slouniki="nazounik2008,tsblm1996,tsbm1984">кабардзі+нцы</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">кабардзі+нцаў</Form>
             <Form tag="DP" slouniki="nazounik2008">кабардзі+нцам</Form>
-            <Form tag="AP" type="nonstandard">кабардзінцы</Form>
             <Form tag="AP" slouniki="nazounik2008,sbm2012">кабардзі+нцаў</Form>
             <Form tag="IP" slouniki="nazounik2008">кабардзі+нцамі</Form>
             <Form tag="LP" slouniki="nazounik2008">кабардзі+нцах</Form>
@@ -4800,7 +4797,7 @@
             <Form tag="DS">казельцу</Form>
             <Form tag="AS">казелец</Form>
             <Form tag="IS">казельцам</Form>
-            <Form tag="LS">казельцу</Form>
+            <Form tag="LS">казельцы</Form>
             <Form tag="NP">казельцы</Form>
             <Form tag="GP">казельцаў</Form>
             <Form tag="DP">казельцам</Form>
@@ -5777,7 +5774,7 @@
             <Form tag="DS">казяльцу</Form>
             <Form tag="AS">казялец</Form>
             <Form tag="IS">казяльцам</Form>
-            <Form tag="LS">казяльцу</Form>
+            <Form tag="LS">казяльцы</Form>
             <Form tag="NP">казяльцы</Form>
             <Form tag="GP">казяльцоў</Form>
             <Form tag="DP">казяльцам</Form>
@@ -37690,7 +37687,7 @@
             <Form tag="DS">каратышу+</Form>
             <Form tag="AS">каратыша+</Form>
             <Form tag="IS">каратышо+м</Form>
-            <Form tag="LS">каратышы+</Form>
+            <Form tag="LS">каратышу+</Form>
             <Form tag="NP">каратышы+</Form>
             <Form tag="GP">каратышо+ў</Form>
             <Form tag="DP">каратыша+м</Form>
@@ -38598,7 +38595,7 @@
             <Form tag="DS">карбо+ванцу</Form>
             <Form tag="AS">карбо+ванец</Form>
             <Form tag="IS">карбо+ванцам</Form>
-            <Form tag="LS">карбо+ванцу</Form>
+            <Form tag="LS">карбо+ванцы</Form>
             <Form tag="NP">карбо+ванцы</Form>
             <Form tag="GP">карбо+ванцаў</Form>
             <Form tag="DP">карбо+ванцам</Form>
@@ -60338,14 +60335,13 @@
             <Form tag="LP">ке+нтарах</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1030852" lemma="кента+ўр" tag="NCAPNM1">
+    <Paradigm pdgId="1030852" lemma="кента+ўр" tag="NCAINM1">
         <Variant id="a" lemma="кента+ўр" pravapis="A1957,A2008" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsblm1996,tsbm1984,krapivabr2012">кента+ўр</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">кента+ўра</Form>
             <Form tag="DS" slouniki="nazounik2008">кента+ўру</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">кента+ўра</Form>
             <Form tag="IS" slouniki="nazounik2008">кента+ўрам</Form>
-            <Form tag="LS" type="nonstandard">кентаўру</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">кента+ўры</Form>
             <Form tag="NP" slouniki="nazounik2008,sbm2012">кента+ўры</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">кента+ўраў</Form>
@@ -61116,7 +61112,7 @@
             <Form tag="DS">ке+ры-блю-тэр'е+ру</Form>
             <Form tag="AS">ке+ры-блю-тэр'е+ра</Form>
             <Form tag="IS">ке+ры-блю-тэр'е+рам</Form>
-            <Form tag="LS">ке+ры-блю-тэр'е+ру</Form>
+            <Form tag="LS">ке+ры-блю-тэр'е+ры</Form>
             <Form tag="NP">ке+ры-блю-тэр'е+ры</Form>
             <Form tag="GP">ке+ры-блю-тэр'е+раў</Form>
             <Form tag="DP">ке+ры-блю-тэр'е+рам</Form>
@@ -73136,7 +73132,7 @@
             <Form tag="DS" slouniki="nazounik2008">кле+цу</Form>
             <Form tag="AS" slouniki="nazounik2008">кле+ц</Form>
             <Form tag="IS" slouniki="nazounik2008">кле+цам</Form>
-            <Form tag="LS" slouniki="nazounik2008">кле+це</Form>
+            <Form tag="LS" slouniki="nazounik2008">кле+цы</Form>
             <Form tag="NP" slouniki="nazounik2008">кляцы+</Form>
             <Form tag="GP" slouniki="nazounik2008">кляцо+ў</Form>
             <Form tag="DP" slouniki="nazounik2008">кляца+м</Form>
@@ -73639,7 +73635,7 @@
             <Form tag="DS">кліку+шу</Form>
             <Form tag="AS">кліку+ша</Form>
             <Form tag="IS">кліку+шам</Form>
-            <Form tag="LS">кліку+шы</Form>
+            <Form tag="LS">кліку+шу</Form>
             <Form tag="NP">кліку+шы</Form>
             <Form tag="GP">кліку+шаў</Form>
             <Form tag="DP">кліку+шам</Form>
@@ -80985,7 +80981,7 @@
             <Form tag="DS">контр-адміра+л-інжыне+ру</Form>
             <Form tag="AS">контр-адміра+л-інжыне+ра</Form>
             <Form tag="IS">контр-адміра+л-інжыне+рам</Form>
-            <Form tag="LS">контр-адміра+л-інжыне+ры</Form>
+            <Form tag="LS">контр-адміра+л-інжыне+ру</Form>
             <Form tag="NP">контр-адміра+л-інжыне+ры</Form>
             <Form tag="GP">контр-адміра+л-інжыне+раў</Form>
             <Form tag="DP">контр-адміра+л-інжыне+рам</Form>
@@ -82251,7 +82247,7 @@
             <Form tag="DS">контртэ+нару</Form>
             <Form tag="AS">контртэ+нар</Form>
             <Form tag="IS">контртэ+нарам</Form>
-            <Form tag="LS">контртэ+нару</Form>
+            <Form tag="LS">контртэ+нары</Form>
             <Form tag="NP">контртэ+нары</Form>
             <Form tag="GP">контртэ+нараў</Form>
             <Form tag="DP">контртэ+нарам</Form>
@@ -130543,7 +130539,7 @@
             <Form tag="DS">лі+дару</Form>
             <Form tag="AS">лі+дар</Form>
             <Form tag="IS">лі+дарам</Form>
-            <Form tag="LS">лі+дару</Form>
+            <Form tag="LS">лі+дары</Form>
             <Form tag="NP">лі+дары</Form>
             <Form tag="GP">лі+дараў</Form>
             <Form tag="DP">лі+дарам</Form>
@@ -130557,7 +130553,7 @@
             <Form tag="DS" slouniki="nazounik2008">лі+дэру</Form>
             <Form tag="AS" slouniki="nazounik2008">лі+дэр</Form>
             <Form tag="IS" slouniki="nazounik2008">лі+дэрам</Form>
-            <Form tag="LS" slouniki="nazounik2008">лі+дэру</Form>
+            <Form tag="LS" slouniki="nazounik2008">лі+дэры</Form>
             <Form tag="NP" slouniki="nazounik2008">лі+дэры</Form>
             <Form tag="GP" slouniki="nazounik2008">лі+дэраў</Form>
             <Form tag="DP" slouniki="nazounik2008">лі+дэрам</Form>
@@ -131064,7 +131060,7 @@
             <Form tag="DS">лізунцу+</Form>
             <Form tag="AS">лізуне+ц</Form>
             <Form tag="IS">лізунцо+м</Form>
-            <Form tag="LS">лізунцу+</Form>
+            <Form tag="LS">лізунцы+</Form>
             <Form tag="NP">лізунцы+</Form>
             <Form tag="GP">лізунцо+ў</Form>
             <Form tag="DP">лізунца+м</Form>
@@ -133205,7 +133201,7 @@
             <Form tag="DS">лінка+ру</Form>
             <Form tag="AS">лінка+р</Form>
             <Form tag="IS">лінка+рам</Form>
-            <Form tag="LS">лінка+ру</Form>
+            <Form tag="LS">лінка+ры</Form>
             <Form tag="NP">лінка+ры</Form>
             <Form tag="GP" slouniki="sbm2012">лінка+раў</Form>
             <Form tag="DP">лінка+рам</Form>
@@ -142724,7 +142720,7 @@
             <Form tag="DS">лыкадзё+ру</Form>
             <Form tag="AS">лыкадзё+ра</Form>
             <Form tag="IS">лыкадзё+рам</Form>
-            <Form tag="LS">лыкадзё+ры</Form>
+            <Form tag="LS">лыкадзё+ру</Form>
             <Form tag="NP">лыкадзё+ры</Form>
             <Form tag="GP">лыкадзё+раў</Form>
             <Form tag="DP">лыкадзё+рам</Form>
@@ -148089,7 +148085,7 @@
             <Form tag="DS" slouniki="nazounik2008">ляні+ўцу</Form>
             <Form tag="AS" slouniki="nazounik2008">ляні+ўца</Form>
             <Form tag="IS" slouniki="nazounik2008">ляні+ўцам</Form>
-            <Form tag="LS" slouniki="nazounik2008">ляні+ўцы</Form>
+            <Form tag="LS" slouniki="nazounik2008">ляні+ўцу</Form>
             <Form tag="NP" slouniki="nazounik2008">ляні+ўцы</Form>
             <Form tag="GP" slouniki="nazounik2008">ляні+ўцаў</Form>
             <Form tag="DP" slouniki="nazounik2008">ляні+ўцам</Form>
@@ -175284,7 +175280,7 @@
             <Form tag="DS">маста+к-дэкара+тару</Form>
             <Form tag="AS">маста+к-дэкара+тара</Form>
             <Form tag="IS">маста+к-дэкара+тарам</Form>
-            <Form tag="LS">маста+к-дэкара+тары</Form>
+            <Form tag="LS">маста+к-дэкара+тару</Form>
             <Form tag="NP">маста+к-дэкара+тары</Form>
             <Form tag="GP">маста+к-дэкара+тараў</Form>
             <Form tag="DP">маста+к-дэкара+тарам</Form>
@@ -187073,10 +187069,8 @@
             <Form tag="NS" slouniki="nazounik2008,tsblm1996,tsbm1984,krapivabr2012">ме+нтар</Form>
             <Form tag="GS" slouniki="nazounik2008">ме+нтара</Form>
             <Form tag="DS" slouniki="nazounik2008">ме+нтару</Form>
-            <Form tag="AS" type="nonstandard">ментар</Form>
             <Form tag="AS" slouniki="nazounik2008">ме+нтара</Form>
             <Form tag="IS" slouniki="nazounik2008">ме+нтарам</Form>
-            <Form tag="LS" type="nonstandard">ментары</Form>
             <Form tag="LS" slouniki="nazounik2008">ме+нтару</Form>
             <Form tag="NP" slouniki="nazounik2008">ме+нтары</Form>
             <Form tag="GP" slouniki="nazounik2008">ме+нтараў</Form>
@@ -192479,7 +192473,7 @@
             <Form tag="DS">метэацэнтру</Form>
             <Form tag="AS">метэацэнтр</Form>
             <Form tag="IS">метэацэнтрам</Form>
-            <Form tag="LS">метэацэнтру</Form>
+            <Form tag="LS">метэацэнтры</Form>
             <Form tag="NP">метэацэнтры</Form>
             <Form tag="GP">метэацэнтраў</Form>
             <Form tag="DP">метэацэнтрам</Form>
@@ -193218,8 +193212,8 @@
             <Form tag="DS" slouniki="nazounik2008,sbm2012">мечано+сцу</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">мечано+сца</Form>
             <Form tag="IS" slouniki="nazounik2008">мечано+сцам</Form>
-            <Form tag="LS" type="nonstandard">мечано+сцы</Form>
-            <Form tag="LS" slouniki="nazounik2008,sbm2012">мечано+сцу</Form>
+            <Form tag="LS">мечано+сцы</Form>
+            <Form tag="LS" type="nonstandard" slouniki="nazounik2008,sbm2012">мечано+сцу</Form>
             <Form tag="NP" slouniki="nazounik2008">мечано+сцы</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">мечано+сцаў</Form>
             <Form tag="DP" slouniki="nazounik2008">мечано+сцам</Form>
@@ -201093,7 +201087,7 @@
             <Form tag="LP" slouniki="nazounik2008">мінаскіда+льніках</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1176952" lemma="міната+ўр" tag="NCAPNM1">
+    <Paradigm pdgId="1176952" lemma="міната+ўр" tag="NCAINM1">
         <Variant id="a" lemma="міната+ўр" pravapis="A1957,A2008" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,krapivabr2012">міната+ўр</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">міната+ўра</Form>
@@ -209116,7 +209110,7 @@
             <Form tag="AS" slouniki="nazounik2008">мо+зг</Form>
             <Form tag="IS" slouniki="nazounik2008">мо+згам</Form>
             <Form tag="LS" slouniki="nazounik2008, sbm2012">мо+згу</Form>
-            <Fan s="мо+зг">ˈmɔz̪ak</Fan>
+            <Fan s="мо́зг">ˈmɔz̪ak</Fan>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1177092" lemma="мо+зг" tag="NCIINM1" meaning="розум; нервовая тканка ў поласці касцей">
@@ -209127,7 +209121,7 @@
             <Form tag="AS" slouniki="nazounik2008">мо+зг</Form>
             <Form tag="IS" slouniki="nazounik2008">мо+згам</Form>
             <Form tag="LS" slouniki="nazounik2008, sbm2012">мо+згу</Form>
-            <Fan s="мо+зг">ˈmɔz̪ak</Fan>
+            <Fan s="мо́зг">ˈmɔz̪ak</Fan>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1031875" lemma="мо+зг" tag="NCIINM1" todo="націск о/ё рукамі" meaning="цэнтральны аддзел нервовай сістэмы; орган мыслення ў чалавека">
@@ -209144,7 +209138,7 @@
             <Form tag="AP" slouniki="nazounik2008, sbm2012">мазгі+</Form>
             <Form tag="IP" slouniki="nazounik2008">мазга+мі</Form>
             <Form tag="LP" slouniki="nazounik2008">мазга+х</Form>
-            <Fan s="мо+зг">ˈmɔz̪ak</Fan>
+            <Fan s="мо́зг">ˈmɔz̪ak</Fan>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1132050" lemma="мо+йва" tag="NCAINF2">
@@ -210217,7 +210211,7 @@
             <Form tag="DS">мо+нстру</Form>
             <Form tag="AS">мо+нстра</Form>
             <Form tag="IS">мо+нстрам</Form>
-            <Form tag="LS">мо+нстру</Form>
+            <Form tag="LS">мо+нстры</Form>
             <Form tag="NP">мо+нстры</Form>
             <Form tag="GP">мо+нстраў</Form>
             <Form tag="DP">мо+нстрам</Form>
@@ -210233,7 +210227,8 @@
             <Form tag="DS" slouniki="nazounik2008,sbm2012">мо+нстру</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">мо+нстра</Form>
             <Form tag="IS" slouniki="nazounik2008">мо+нстрам</Form>
-            <Form tag="LS" slouniki="nazounik2008">мо+нстры</Form>
+            <Form tag="LS">мо+нстру</Form>
+            <Form tag="LS" type="nonstandard" slouniki="nazounik2008">мо+нстры</Form>
             <Form tag="NP" slouniki="nazounik2008">мо+нстры</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">мо+нстраў</Form>
             <Form tag="DP" slouniki="nazounik2008">мо+нстрам</Form>
@@ -210277,7 +210272,7 @@
             <Form tag="DS">мо+нстру</Form>
             <Form tag="AS">мо+нстар</Form>
             <Form tag="IS">мо+нстрам</Form>
-            <Form tag="LS">мо+нстру</Form>
+            <Form tag="LS">мо+нстры</Form>
             <Form tag="NP">мо+нстры</Form>
             <Form tag="GP">мо+нстраў</Form>
             <Form tag="DP">мо+нстрам</Form>
@@ -211631,7 +211626,7 @@
             <Form tag="DS">моталі+дару</Form>
             <Form tag="AS">моталі+дара</Form>
             <Form tag="IS">моталі+дарам</Form>
-            <Form tag="LS">моталі+дары</Form>
+            <Form tag="LS">моталі+дару</Form>
             <Form tag="NP">моталі+дары</Form>
             <Form tag="GP">моталі+дараў</Form>
             <Form tag="DP">моталі+дарам</Form>
@@ -218820,7 +218815,7 @@
             <Form tag="DS">мыльцу</Form>
             <Form tag="AS">мылец</Form>
             <Form tag="IS">мыльцам</Form>
-            <Form tag="LS">мыльцу</Form>
+            <Form tag="LS">мыльцы</Form>
             <Form tag="NP">мыльцы</Form>
             <Form tag="GP">мыльцоў</Form>
             <Form tag="DP">мыльцам</Form>
@@ -221406,7 +221401,7 @@
             <Form tag="DS">мя+клышу</Form>
             <Form tag="AS">мя+клыша</Form>
             <Form tag="IS">мя+клышам</Form>
-            <Form tag="LS">мя+клышу</Form>
+            <Form tag="LS">мя+клышы</Form>
             <Form tag="NP">мя+клышы</Form>
             <Form tag="GP">мя+клышаў</Form>
             <Form tag="DP">мя+клышам</Form>
@@ -240756,7 +240751,7 @@
             <Form tag="DS">нармаліза+тару</Form>
             <Form tag="AS">нармаліза+тара</Form>
             <Form tag="IS">нармаліза+тарам</Form>
-            <Form tag="LS">нармаліза+тары</Form>
+            <Form tag="LS">нармаліза+тару</Form>
             <Form tag="NP">нармаліза+тары</Form>
             <Form tag="GP">нармаліза+тараў</Form>
             <Form tag="DP">нармаліза+тарам</Form>
@@ -347486,7 +347481,8 @@
             <Form tag="DS" slouniki="nazounik2008">пантачу+</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">пантача+</Form>
             <Form tag="IS" slouniki="nazounik2008">пантачо+м</Form>
-            <Form tag="LS" slouniki="nazounik2008,sbm2012">пантачы+</Form>
+            <Form tag="LS">пантачу+</Form>
+            <Form tag="LS" type="nonstandard" slouniki="nazounik2008,sbm2012">пантачы+</Form>
             <Form tag="NP" slouniki="nazounik2008,sbm2012">пантачы+</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">пантачо+ў</Form>
             <Form tag="DP" slouniki="nazounik2008">пантача+м</Form>
@@ -359214,7 +359210,7 @@
             <Form tag="DS">партнё+ру</Form>
             <Form tag="AS">партнё+р</Form>
             <Form tag="IS">партнё+рам</Form>
-            <Form tag="LS">партнё+ру</Form>
+            <Form tag="LS">партнё+ры</Form>
             <Form tag="NP">партнё+ры</Form>
             <Form tag="GP">партнё+раў</Form>
             <Form tag="DP">партнё+рам</Form>
@@ -435587,7 +435583,7 @@
             <Form tag="DS">постгласа+тару</Form>
             <Form tag="AS">постгласа+тара</Form>
             <Form tag="IS">постгласа+тарам</Form>
-            <Form tag="LS">постгласа+тары</Form>
+            <Form tag="LS">постгласа+тару</Form>
             <Form tag="NP">постгласа+тары</Form>
             <Form tag="GP">постгласа+тараў</Form>
             <Form tag="DP">постгласа+тарам</Form>
@@ -446537,7 +446533,7 @@
             <Form tag="DS">празо+ру</Form>
             <Form tag="AS">празо+р</Form>
             <Form tag="IS">празо+рам</Form>
-            <Form tag="LS">празо+ру</Form>
+            <Form tag="LS">празо+ры</Form>
             <Form tag="NP">празо+ры</Form>
             <Form tag="GP">празо+раў</Form>
             <Form tag="DP">празо+рам</Form>
@@ -462949,7 +462945,7 @@
             <Form tag="DS" slouniki="sbm2012">прачуха+нцу</Form>
             <Form tag="AS">прачуха+нец</Form>
             <Form tag="IS">прачуха+нцам</Form>
-            <Form tag="LS" slouniki="sbm2012">прачуха+нцу</Form>
+            <Form tag="LS">прачуха+нцы</Form>
             <Form tag="NP">прачуха+нцы</Form>
             <Form tag="GP" slouniki="sbm2012">прачуха+нцаў</Form>
             <Form tag="DP">прачуха+нцам</Form>

@@ -1300,7 +1300,7 @@
             <Form tag="DS">рабселька+ру</Form>
             <Form tag="AS">рабселька+ра</Form>
             <Form tag="IS">рабселька+рам</Form>
-            <Form tag="LS">рабселька+ры</Form>
+            <Form tag="LS">рабселька+ру</Form>
             <Form tag="NP">рабселька+ры</Form>
             <Form tag="GP">рабселька+раў</Form>
             <Form tag="DP">рабселька+рам</Form>
@@ -1314,7 +1314,7 @@
             <Form tag="DS">рабселько+ру</Form>
             <Form tag="AS">рабселько+ра</Form>
             <Form tag="IS">рабселько+рам</Form>
-            <Form tag="LS">рабселько+ры</Form>
+            <Form tag="LS">рабселько+ру</Form>
             <Form tag="NP" slouniki="tsbm1984">рабселько+ры</Form>
             <Form tag="GP">рабселько+раў</Form>
             <Form tag="DP">рабселько+рам</Form>
@@ -21904,7 +21904,7 @@
             <Form tag="DS" slouniki="sbm2012">ра+йдару</Form>
             <Form tag="AS" slouniki="sbm2012">ра+йдар</Form>
             <Form tag="IS">ра+йдарам</Form>
-            <Form tag="LS" slouniki="sbm2012">ра+йдару</Form>
+            <Form tag="LS">ра+йдары</Form>
             <Form tag="NP" slouniki="sbm2012">ра+йдары</Form>
             <Form tag="GP" slouniki="sbm2012">ра+йдараў</Form>
             <Form tag="DP">ра+йдарам</Form>
@@ -21918,7 +21918,7 @@
             <Form tag="DS">ра+йдэру</Form>
             <Form tag="AS">ра+йдэр</Form>
             <Form tag="IS">ра+йдэрам</Form>
-            <Form tag="LS">ра+йдэру</Form>
+            <Form tag="LS">ра+йдэры</Form>
             <Form tag="NP">ра+йдэры</Form>
             <Form tag="GP">ра+йдэраў</Form>
             <Form tag="DP">ра+йдэрам</Form>
@@ -55097,7 +55097,7 @@
             <Form tag="DS">рэгістра+тару</Form>
             <Form tag="AS">рэгістра+тар</Form>
             <Form tag="IS">рэгістра+тарам</Form>
-            <Form tag="LS">рэгістра+тару</Form>
+            <Form tag="LS">рэгістра+тары</Form>
             <Form tag="NP">рэгістра+тары</Form>
             <Form tag="GP">рэгістра+тараў</Form>
             <Form tag="DP">рэгістра+тарам</Form>
@@ -67484,7 +67484,7 @@
             <Form tag="DS">рээкспарцё+ру</Form>
             <Form tag="AS">рээкспарцё+ра</Form>
             <Form tag="IS">рээкспарцё+рам</Form>
-            <Form tag="LS">рээкспарцё+ры</Form>
+            <Form tag="LS">рээкспарцё+ру</Form>
             <Form tag="NP">рээкспарцё+ры</Form>
             <Form tag="GP">рээкспарцё+раў</Form>
             <Form tag="DP">рээкспарцё+рам</Form>
@@ -85318,14 +85318,13 @@
             <Form tag="LP" type="potential">самерса+бах</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1034209" lemma="саме+ц" tag="NCAPNM1">
+    <Paradigm pdgId="1034209" lemma="саме+ц" tag="NCAINM1">
         <Variant id="a" lemma="саме+ц" slouniki="piskunou2012:172055" pravapis="A1957,A2008" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsblm1996,tsbm1984,krapivabr2012">саме+ц</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">самца+</Form>
             <Form tag="DS" slouniki="nazounik2008">самцу+</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">самца+</Form>
             <Form tag="IS" slouniki="nazounik2008">самцо+м</Form>
-            <Form tag="LS" type="nonstandard">самцу</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">самцы+</Form>
             <Form tag="NP" slouniki="nazounik2008,sbm2012">самцы+</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">самцо+ў</Form>
@@ -91445,15 +91444,15 @@
             <Form tag="LP">сату+рніях</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1034279" lemma="саты+р" tag="NCAPNM1">
+    <Paradigm pdgId="1034279" lemma="саты+р" tag="NCAINM1">
         <Variant id="a" lemma="саты+р" slouniki="piskunou2012:172945" pravapis="A2008" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsblm1996,tsbm1984,krapivabr2012" pravapis="A1957,A2008">саты+р</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012" pravapis="A1957,A2008">саты+ра</Form>
             <Form tag="DS" slouniki="nazounik2008,sbm2012" pravapis="A1957,A2008">саты+ру</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012" pravapis="A1957,A2008">саты+ра</Form>
             <Form tag="IS" slouniki="nazounik2008" pravapis="A1957,A2008">саты+рам</Form>
-            <Form tag="LS" slouniki="sbm2012" pravapis="A2008">саты+ру</Form>
-            <Form tag="LS" type="nonstandard" slouniki="nazounik2008" pravapis="A1957,A2008">саты+ры</Form>
+            <Form tag="LS" type="nonstandard" slouniki="sbm2012" pravapis="A2008">саты+ру</Form>
+            <Form tag="LS" slouniki="nazounik2008" pravapis="A1957,A2008">саты+ры</Form>
             <Form tag="NP" slouniki="nazounik2008" pravapis="A1957,A2008">саты+ры</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012" pravapis="A1957,A2008">саты+раў</Form>
             <Form tag="DP" slouniki="nazounik2008" pravapis="A1957,A2008">саты+рам</Form>
@@ -95807,7 +95806,7 @@
             <Form tag="DS">све+тачу</Form>
             <Form tag="AS">све+тача</Form>
             <Form tag="IS">све+тачам</Form>
-            <Form tag="LS">све+тачы</Form>
+            <Form tag="LS">све+тачу</Form>
             <Form tag="NP">све+тачы</Form>
             <Form tag="GP">све+тачаў</Form>
             <Form tag="DP">све+тачам</Form>
@@ -97780,7 +97779,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1022874" lemma="сво+лач" tag="NCAPNF3">
-        <Variant id="a" lemma="сво+лач" slouniki="piskunou2012:173888" pravapis="A1957,A2008" rules="exFormsCountGPAP" prystauki="">
+        <Variant id="a" lemma="сво+лач" slouniki="piskunou2012:173888" pravapis="A1957,A2008" rules="exFormsCountGPAP,exFormLSEnd" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,tsblm1996,tsbm1984,krapivabr2012">сво+лач</Form>
             <Form tag="GS" slouniki="nazounik2008">сво+лачы</Form>
             <Form tag="DS" slouniki="nazounik2008">сво+лачы</Form>
@@ -159702,7 +159701,7 @@
             <Form tag="DS">ста+ртару</Form>
             <Form tag="AS">ста+ртара</Form>
             <Form tag="IS">ста+ртарам</Form>
-            <Form tag="LS" slouniki="sbm2012">ста+ртары</Form>
+            <Form tag="LS" slouniki="sbm2012">ста+ртару</Form>
             <Form tag="NP" slouniki="sbm2012">ста+ртары</Form>
             <Form tag="GP" slouniki="sbm2012">ста+ртараў</Form>
             <Form tag="DP">ста+ртарам</Form>
@@ -159716,7 +159715,7 @@
             <Form tag="DS" slouniki="nazounik2008">ста+ртэру</Form>
             <Form tag="AS">ста+ртэра</Form>
             <Form tag="IS" slouniki="nazounik2008">ста+ртэрам</Form>
-            <Form tag="LS" slouniki="nazounik2008">ста+ртэры</Form>
+            <Form tag="LS" slouniki="nazounik2008">ста+ртэру</Form>
             <Form tag="NP" slouniki="nazounik2008">ста+ртэры</Form>
             <Form tag="GP" slouniki="nazounik2008">ста+ртэраў</Form>
             <Form tag="DP" slouniki="nazounik2008">ста+ртэрам</Form>
@@ -159732,7 +159731,7 @@
             <Form tag="DS" slouniki="sbm2012">ста+ртару</Form>
             <Form tag="AS">ста+ртар</Form>
             <Form tag="IS">ста+ртарам</Form>
-            <Form tag="LS" slouniki="sbm2012">ста+ртару</Form>
+            <Form tag="LS" slouniki="sbm2012">ста+ртары</Form>
             <Form tag="NP">ста+ртары</Form>
             <Form tag="GP" slouniki="sbm2012">ста+ртараў</Form>
             <Form tag="DP">ста+ртарам</Form>
@@ -159746,7 +159745,7 @@
             <Form tag="DS" slouniki="nazounik2008">ста+ртэру</Form>
             <Form tag="AS" slouniki="nazounik2008">ста+ртэр</Form>
             <Form tag="IS" slouniki="nazounik2008">ста+ртэрам</Form>
-            <Form tag="LS" slouniki="nazounik2008">ста+ртэру</Form>
+            <Form tag="LS" slouniki="nazounik2008">ста+ртэры</Form>
             <Form tag="NP" slouniki="nazounik2008">ста+ртэры</Form>
             <Form tag="GP" slouniki="nazounik2008">ста+ртэраў</Form>
             <Form tag="DP" slouniki="nazounik2008">ста+ртэрам</Form>
@@ -162738,7 +162737,7 @@
             <Form tag="DS">сто+ражу</Form>
             <Form tag="AS">сто+раж</Form>
             <Form tag="IS">сто+ражам</Form>
-            <Form tag="LS">сто+ражу</Form>
+            <Form tag="LS">сто+ражы</Form>
             <Form tag="NP">сто+ражы</Form>
             <Form tag="GP">сто+ражаў</Form>
             <Form tag="DP">сто+ражам</Form>
@@ -167067,7 +167066,7 @@
             <Form tag="DS">стры+меру</Form>
             <Form tag="AS">стры+мера</Form>
             <Form tag="IS">стры+мерам</Form>
-            <Form tag="LS">стры+меры</Form>
+            <Form tag="LS">стры+меру</Form>
             <Form tag="NP">стры+меры</Form>
             <Form tag="GP">стры+мераў</Form>
             <Form tag="DP">стры+мерам</Form>
@@ -170073,7 +170072,7 @@
             <Form tag="LP" slouniki="nazounik2008">стыпендыя+тках</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1183730" lemma="сты+плер" tag="NCAPNM1">
+    <Paradigm pdgId="1183730" lemma="сты+плер" tag="NCAINM1" meaning="конь">
         <Variant id="a" lemma="сты+плер" slouniki="piskunou2012:183731" pravapis="A1957,A2008" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsbm1984,krapivabr2012">сты+плер</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">сты+плера</Form>
@@ -192689,10 +192688,8 @@
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsbm1984">сцяга+ч</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">сцягача+</Form>
             <Form tag="DS" slouniki="nazounik2008,sbm2012">сцягачу+</Form>
-            <Form tag="AS" type="nonstandard">сцягач</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">сцягача+</Form>
             <Form tag="IS" slouniki="nazounik2008">сцягачо+м</Form>
-            <Form tag="LS" type="nonstandard">сцягачы</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">сцягачу+</Form>
             <Form tag="NP" slouniki="nazounik2008">сцягачы+</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">сцягачо+ў</Form>
@@ -217555,7 +217552,7 @@
             <Form tag="DS">транзіцё+ру</Form>
             <Form tag="AS">транзіцё+р</Form>
             <Form tag="IS">транзіцё+рам</Form>
-            <Form tag="LS">транзіцё+ру</Form>
+            <Form tag="LS">транзіцё+ры</Form>
             <Form tag="NP">транзіцё+ры</Form>
             <Form tag="GP">транзіцё+раў</Form>
             <Form tag="DP">транзіцё+рам</Form>
@@ -226150,7 +226147,7 @@
             <Form tag="DS">трыангуля+тару</Form>
             <Form tag="AS">трыангуля+тара</Form>
             <Form tag="IS">трыангуля+тарам</Form>
-            <Form tag="LS">трыангуля+тары</Form>
+            <Form tag="LS">трыангуля+тару</Form>
             <Form tag="NP">трыангуля+тары</Form>
             <Form tag="GP">трыангуля+тараў</Form>
             <Form tag="DP">трыангуля+тарам</Form>
@@ -248942,7 +248939,7 @@
             <Form tag="DS">тэ+стару</Form>
             <Form tag="AS">тэ+стара</Form>
             <Form tag="IS">тэ+старам</Form>
-            <Form tag="LS">тэ+стары</Form>
+            <Form tag="LS">тэ+стару</Form>
             <Form tag="NP">тэ+стары</Form>
             <Form tag="GP">тэ+стараў</Form>
             <Form tag="DP">тэ+старам</Form>
@@ -267742,7 +267739,7 @@
             <Form tag="DS">упі+ру</Form>
             <Form tag="AS">упі+ра</Form>
             <Form tag="IS">упі+рам</Form>
-            <Form tag="LS">упі+ру</Form>
+            <Form tag="LS">упі+ры</Form>
             <Form tag="NP">упі+ры</Form>
             <Form tag="GP">упі+раў</Form>
             <Form tag="DP">упі+рам</Form>
@@ -295481,7 +295478,7 @@
             <Form tag="DS" slouniki="sbm2012">фі+нішару</Form>
             <Form tag="AS" slouniki="sbm2012">фі+нішар</Form>
             <Form tag="IS">фі+нішарам</Form>
-            <Form tag="LS" slouniki="sbm2012">фі+нішару</Form>
+            <Form tag="LS" slouniki="sbm2012">фі+нішары</Form>
             <Form tag="NP">фі+нішары</Form>
             <Form tag="GP" slouniki="sbm2012">фі+нішараў</Form>
             <Form tag="DP">фі+нішарам</Form>
@@ -295495,7 +295492,7 @@
             <Form tag="DS" slouniki="nazounik2008">фі+нішэру</Form>
             <Form tag="AS" slouniki="nazounik2008">фі+нішэр</Form>
             <Form tag="IS" slouniki="nazounik2008">фі+нішэрам</Form>
-            <Form tag="LS" slouniki="nazounik2008">фі+нішэру</Form>
+            <Form tag="LS" slouniki="nazounik2008">фі+нішэры</Form>
             <Form tag="NP" slouniki="nazounik2008">фі+нішэры</Form>
             <Form tag="GP" slouniki="nazounik2008">фі+нішэраў</Form>
             <Form tag="DP" slouniki="nazounik2008">фі+нішэрам</Form>
@@ -319940,7 +319937,7 @@
             <Form tag="DS">хедла+йнеру</Form>
             <Form tag="AS">хедла+йнер</Form>
             <Form tag="IS">хедла+йнерам</Form>
-            <Form tag="LS">хедла+йнеру</Form>
+            <Form tag="LS">хедла+йнеры</Form>
             <Form tag="NP">хедла+йнеры</Form>
             <Form tag="GP">хедла+йнераў</Form>
             <Form tag="DP">хедла+йнерам</Form>
@@ -332131,10 +332128,10 @@
             <Form tag="AS">хэтчбэ+к</Form>
             <Form tag="IS">хэтчбэ+кам</Form>
             <Form tag="LS" slouniki="sbm2012">хэтчбэ+ку</Form>
-            <Fan s="хэтчбэ+к">xɛˈd͡ʐbɛk</Fan>
-            <Fan s="хэтчбэ+ка">xɛˈd͡ʐbɛka</Fan>
-            <Fan s="хэтчбэ+ку">xɛˈd͡ʐbɛku</Fan>
-            <Fan s="хэтчбэ+кам">xɛˈd͡ʐbɛkam</Fan>
+            <Fan s="хэтчбэ́к">xɛˈd͡ʐbɛk</Fan>
+            <Fan s="хэтчбэ́ка">xɛˈd͡ʐbɛka</Fan>
+            <Fan s="хэтчбэ́ку">xɛˈd͡ʐbɛku</Fan>
+            <Fan s="хэтчбэ́кам">xɛˈd͡ʐbɛkam</Fan>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1036622" lemma="хэ+ш" tag="NCIINM1">
@@ -347082,7 +347079,7 @@
             <Form tag="LP">цэнта+лах</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1202992" lemma="цэнта+ўр" tag="NCAPNM1">
+    <Paradigm pdgId="1202992" lemma="цэнта+ўр" tag="NCAINM1">
         <Variant id="a" lemma="цэнта+ўр" pravapis="A1957,A2008" prystauki="">
             <Form tag="NS" slouniki="krapivabr2012,tsbm1984">цэнта+ўр</Form>
             <Form tag="GS">цэнта+ўра</Form>
@@ -347911,14 +347908,13 @@
             <Form tag="LP">цэраты+тах</Form>
         </Variant>
     </Paradigm>
-    <Paradigm pdgId="1133400" lemma="цэ+рбер" tag="NCAPNM1">
+    <Paradigm pdgId="1133400" lemma="цэ+рбер" tag="NCAINM1">
         <Variant id="a" lemma="цэ+рбер" pravapis="A1957,A2008">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsblm1996,tsbm1984,krapivabr2012">цэ+рбер</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">цэ+рбера</Form>
             <Form tag="DS" slouniki="nazounik2008">цэ+рберу</Form>
             <Form tag="AS" slouniki="nazounik2008,sbm2012">цэ+рбера</Form>
             <Form tag="IS" slouniki="nazounik2008">цэ+рберам</Form>
-            <Form tag="LS" type="nonstandard">цэрберу</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">цэ+рберы</Form>
             <Form tag="NP" slouniki="nazounik2008,sbm2012">цэ+рберы</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">цэ+рбераў</Form>
@@ -358697,13 +358693,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1036817" lemma="чацве+р" tag="NCIINM1">
-        <Variant id="a" lemma="чацве+р" slouniki="piskunou2012:209519" pravapis="A1957,A2008" prystauki="">
+        <Variant id="a" lemma="чацве+р" slouniki="piskunou2012:209519" pravapis="A1957,A2008" rules="exFormLSEnd" prystauki="">
             <Form tag="NS" slouniki="nazounik2008,sbm2012,tsblm1996,tsbm1984,krapivabr2012">чацве+р</Form>
             <Form tag="GS" slouniki="nazounik2008,sbm2012">чацвярга+</Form>
             <Form tag="DS" slouniki="nazounik2008,sbm2012">чацвяргу+</Form>
             <Form tag="AS" slouniki="nazounik2008">чацве+р</Form>
             <Form tag="IS" slouniki="nazounik2008">чацвярго+м</Form>
-            <Form tag="LS" type="nonstandard">чацвяргы</Form>
             <Form tag="LS" slouniki="nazounik2008,sbm2012">чацвяргу+</Form>
             <Form tag="NP" slouniki="nazounik2008">чацвяргі+</Form>
             <Form tag="GP" slouniki="nazounik2008,sbm2012">чацвярго+ў</Form>
@@ -380485,7 +380480,7 @@
             <Form tag="DS">шны+пару</Form>
             <Form tag="AS">шны+пара</Form>
             <Form tag="IS">шны+парам</Form>
-            <Form tag="LS">шны+пары</Form>
+            <Form tag="LS">шны+пару</Form>
             <Form tag="NP">шны+пары</Form>
             <Form tag="GP">шны+параў</Form>
             <Form tag="DP">шны+парам</Form>
@@ -426492,7 +426487,7 @@
             <Form tag="DS" slouniki="sbm2012">я+карцу</Form>
             <Form tag="AS" slouniki="sbm2012">я+карац</Form>
             <Form tag="IS">я+карцам</Form>
-            <Form tag="LS">я+карцу</Form>
+            <Form tag="LS">я+карцы</Form>
             <Form tag="NP">я+карцы</Form>
             <Form tag="GP" slouniki="sbm2012">я+карцаў</Form>
             <Form tag="DP">я+карцам</Form>

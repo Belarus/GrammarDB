@@ -9,15 +9,11 @@
 		<relativePath>../pom.xml</relativePath>
 	</parent>
 
-	<artifactId>linguistics.grammardb.data.cache</artifactId>
-	<name>GrammarDB as in-memory cache</name>
-
-	<properties>
-		<maven.build.timestamp.format>yyyyMM</maven.build.timestamp.format>
-	</properties>
+	<artifactId>linguistics.grammardb.data.assembly</artifactId>
+	<packaging>pom</packaging>
+	<name>GrammarDB database exports</name>
 
 	<build>
-		<finalName>RELEASE-${maven.build.timestamp}</finalName>
 		<plugins>
 			<plugin>
 				<groupId>io.github.belarus</groupId>
@@ -51,31 +47,6 @@
 			</plugin>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-resources-plugin</artifactId>
-				<version>3.3.1</version>
-				<executions>
-					<execution>
-						<id>copy-generated-resources</id>
-						<phase>prepare-package</phase>
-						<goals>
-							<goal>copy-resources</goal>
-						</goals>
-						<configuration>
-							<outputDirectory>${project.build.outputDirectory}</outputDirectory>
-							<resources>
-								<resource>
-									<directory>${project.build.directory}/export/binary-cache/</directory>
-									<includes>
-										<include>**/*</include>
-									</includes>
-								</resource>
-							</resources>
-						</configuration>
-					</execution>
-				</executions>
-			</plugin>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-assembly-plugin</artifactId>
 				<executions>
 					<execution>
@@ -85,7 +56,6 @@
 						</goals>
 						<configuration>
 							<appendAssemblyId>false</appendAssemblyId>
-							<attach>false</attach>
 							<descriptors>
 								<descriptor>${project.basedir}/data-assembly.xml</descriptor>
 							</descriptors>

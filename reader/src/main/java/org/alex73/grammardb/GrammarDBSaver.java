@@ -298,10 +298,10 @@ public class GrammarDBSaver {
             String w2 = StressUtils.unstress(v2.toLowerCase(BE));
             int r = BEL.compare(w1.toLowerCase(), w2.toLowerCase());
             if (r == 0) {
-                r = BEL.compare(v1.toLowerCase(), v1.toLowerCase());
+                r = BEL.compare(v1.toLowerCase(), v2.toLowerCase());
             }
             if (r == 0) {
-                r = BEL.compare(v1, v1);
+                r = BEL.compare(v1, v2);
             }
             if (r == 0) {
                 r = BEL.compare(p1.getLemma(), p2.getLemma());

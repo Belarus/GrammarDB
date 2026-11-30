@@ -1,13 +1,5 @@
 package org.alex73.grammardb.utils;
 
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.text.Collator;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
-import java.util.stream.Collectors;
-
 import org.alex73.grammardb.FormsReadyFilter;
 import org.alex73.grammardb.GrammarDB2;
 import org.alex73.grammardb.StressUtils;
@@ -21,12 +13,17 @@ import org.apache.maven.plugins.annotations.Mojo;
 import org.apache.maven.plugins.annotations.Parameter;
 import org.apache.maven.project.MavenProject;
 
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.text.Collator;
+import java.util.*;
+
 /**
  * Экспартуе спіс слоў для spell checker.
  */
 @Mojo(name = "export-spell-checker", defaultPhase = LifecyclePhase.COMPILE)
 public class ExportSpellChecker extends AbstractMojo {
-    static final Collator BE = Collator.getInstance(Locale.forLanguageTag("be"));
+    static final ThreadLocal<Collator> BE_THREAD_LOCAL = ThreadLocal.withInitial(() -> Collator.getInstance(Locale.forLanguageTag("be")));
 
     @Parameter(defaultValue = "${project}", required = true, readonly = true)
     MavenProject project;
@@ -51,21 +48,21 @@ public class ExportSpellChecker extends AbstractMojo {
     private void run() throws Exception {
         GrammarDB2 db = GrammarDB2.initializeFromDir(Path.of(xmlDataDir).toAbsolutePath().toString());
 
-        List<String> list2008stressed = new ArrayList<>();
-        List<String> allWordsStressed = new ArrayList<>();
+        Set<String> list2008stressed = new HashSet<>();
+        Set<String> allWordsStressed = new HashSet<>();
 
         System.out.println("Збор слоў для праверкі правапісу...");
         db.getAllParadigms().forEach(p -> {
             for (Variant v : p.getVariant()) {
                 for (Form f : v.getForm()) {
                     if (!f.getValue().isEmpty()) {
-                        allWordsStressed.add(f.getValue().replace('+', '\u0301').replace(GrammarDB2.pravilny_apostraf, '\''));
+                        allWordsStressed.add(f.getValue());
                     }
                 }
                 List<Form> fsSpell = FormsReadyFilter.getAcceptedForms(FormsReadyFilter.MODE.SPELL, p, v);
                 if (fsSpell != null) {
                     for (Form f : fsSpell) {
-                        list2008stressed.add(f.getValue().replace('+', '\u0301').replace(GrammarDB2.pravilny_apostraf, '\''));
+                        list2008stressed.add(f.getValue());
                     }
                 }
             }
@@ -76,9 +73,14 @@ public class ExportSpellChecker extends AbstractMojo {
         duplicateU(allWordsStressed);
         System.out.println("Сартаванне спісаў...");
 
-        List<String> list2008uniqUnstessed = list2008stressed.stream().map(w -> StressUtils.unstress(w)).sorted(BE).distinct().collect(Collectors.toList());
-        List<String> list2008uniqStressed = list2008stressed.stream().sorted(BE).distinct().collect(Collectors.toList());
-        List<String> allWordsUniqUnstessed = allWordsStressed.stream().map(w -> StressUtils.unstress(w)).sorted(BE).distinct().collect(Collectors.toList());
+        String[] list2008uniqStressed = list2008stressed.toArray(new String[list2008stressed.size()]);
+        Arrays.parallelSort(list2008uniqStressed, (a, b) -> BE_THREAD_LOCAL.get().compare(a, b));
+
+        String[] list2008uniqUnstressed = list2008stressed.stream().map(w -> StressUtils.unstress(w)).distinct().toArray(String[]::new);
+        Arrays.parallelSort(list2008uniqUnstressed, (a, b) -> BE_THREAD_LOCAL.get().compare(a, b));
+
+        String[] allWordsUniqUnstressed = allWordsStressed.stream().map(w -> StressUtils.unstress(w)).distinct().toArray(String[]::new);
+        Arrays.parallelSort(allWordsUniqUnstressed, (a, b) -> BE_THREAD_LOCAL.get().compare(a, b));
 
         Path out = Path.of(textOutputFile2008);
         Path outStress = Path.of(textOutputFile2008withStress);
@@ -86,16 +88,16 @@ public class ExportSpellChecker extends AbstractMojo {
         Files.createDirectories(out.getParent());
         Files.createDirectories(outStress.getParent());
         Files.createDirectories(all.getParent());
-        Files.write(out, list2008uniqUnstessed);
-        Files.write(outStress, list2008uniqStressed);
-        Files.write(all, allWordsUniqUnstessed);
+        Files.write(out, Arrays.asList(list2008uniqUnstressed));
+        Files.write(outStress, Arrays.asList(list2008uniqStressed));
+        Files.write(all, Arrays.asList(allWordsUniqUnstressed));
     }
 
-    static void duplicateU(List<String> words) {
-        for (int i = 0; i < words.size(); i++) {
-            if (words.get(i).startsWith("у") && !words.get(i).startsWith("у" + GrammarDB2.pravilny_nacisk)) {
+    static void duplicateU(Set<String> words) {
+        for (String w : new ArrayList<>(words)) {
+            if (w.startsWith("у") && !w.startsWith("у" + GrammarDB2.pravilny_nacisk)) {
                 // пачынаецца з ненаціскнога "у", дадаем варыянт з "ў"
-                String neww = "ў" + words.get(i).substring(1);
+                String neww = "ў" + w.substring(1);
                 words.add(neww);
             }
         }

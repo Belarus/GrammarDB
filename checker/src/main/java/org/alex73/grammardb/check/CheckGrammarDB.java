@@ -606,6 +606,7 @@ public class CheckGrammarDB {
                 break;
             case "AM4":
                 checkNAEquals(type, p, v, "AP", "GP");
+                break;
             case "AM6":
                 checkNAEquals(type, p, v, "AP", "GP");
                 break;
@@ -774,6 +775,9 @@ public class CheckGrammarDB {
         }
         char asabovasc = belarusianTags.getValueOfGroup(vTag, "Асабовасць");
         for (Form f : va.getForm()) {
+            if (f.getType() == FormType.NONSTANDARD || f.getType() == FormType.POTENTIAL) {
+                continue;
+            }
             if (!f.getTag().equals("LS")) {
                 continue;
             }
@@ -781,20 +785,20 @@ public class CheckGrammarDB {
             if (!m.matches()) {
                 throw new KnownError("7_kancatki_asabovych", "LS не заканчваецца на галосную");
             }
-            String asnova = m.group(1);
+            String asnova = StressUtils.unstress(va.getLemma());
             switch (asabovasc) {
             case 'P': // асабовы
-                if (asnova.endsWith("ж") && asnova.endsWith("ш") && asnova.endsWith("ч") && asnova.endsWith("дж")
-                        && asnova.endsWith("ц") && asnova.endsWith("р") && asnova.endsWith("г") && asnova.endsWith("к")
-                        && asnova.endsWith("х")) {
+                if (asnova.endsWith("ж") || asnova.endsWith("ш") || asnova.endsWith("ч") || asnova.endsWith("дж")
+                        || asnova.endsWith("ц") || asnova.endsWith("р") || asnova.endsWith("г") || asnova.endsWith("к")
+                        || asnova.endsWith("х")) {
                     if (!m.group(2).equals("у")) {
                         throw new KnownError("7_kancatki_asabovych", "Асабовы LS канчаецца не на -у");
                     }
                 }
                 break;
             case 'I': // неасабовы
-                if (asnova.endsWith("ж") && asnova.endsWith("ш") && asnova.endsWith("ч") && asnova.endsWith("дж")
-                        && asnova.endsWith("ц") && asnova.endsWith("р")) {
+                if (asnova.endsWith("ж") || asnova.endsWith("ш") || asnova.endsWith("ч") || asnova.endsWith("дж")
+                        || asnova.endsWith("ц") || asnova.endsWith("р")) {
                     if (!m.group(2).equals("ы")) {
                         throw new KnownError("7_kancatki_asabovych", "Асабовы LS канчаецца не на -ы");
                     }
@@ -1077,10 +1081,10 @@ public class CheckGrammarDB {
         }
         char zv = belarusianTags.getValueOfGroup(vTag, "Зваротнасць");
         char zvp;
-        String lemma = StressUtils.unstress(p.getLemma());
+        String lemma = StressUtils.unstress(v.getLemma());
         if (lemma.endsWith("ся") || lemma.endsWith("цца")) {
             zvp = 'R';
-        } else if (lemma.endsWith("ць") || lemma.endsWith("чы") || lemma.endsWith("ці")) {
+        } else if (lemma.endsWith("ць") || lemma.endsWith("чы") || lemma.endsWith("ч") ||lemma.endsWith("ці")) {
             zvp = 'N';
         } else {
             throw new KnownError("4_zvarotnasc", "Незразумелая зваротнасьць па канчатку лемы");
@@ -1414,7 +1418,7 @@ public class CheckGrammarDB {
         if ("ыьў'+-, ".indexOf(w.charAt(0)) >= 0)
             throw new KnownError("1_litary", "Няправільная першая літара: '" + w + "'");
 
-        if (w.matches("[бпм]ь"))
+        if (w.matches(".*[бпм]ь"))
             throw new KnownError("1_litary", "Няправільныя апошнія літары: '" + w + "'");
     }
 

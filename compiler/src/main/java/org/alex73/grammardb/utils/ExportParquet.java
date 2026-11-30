@@ -45,7 +45,7 @@ public class ExportParquet {
                     line.variantLemma = v.getLemma();
                     line.variantType = v.getType() != null ? v.getType().value() : null;
                     line.paradigmOptions = p.getOptions() != null ? p.getOptions().value() : null;
-                    line.regulationType = v.getRegulation() != null ? v.getRegulation().name() : null;
+                    line.regulationType = v.getRegulation() != null ? v.getRegulation().name() : (p.getRegulation() != null ? p.getRegulation().name() : null);
                     line.meaning = p.getMeaning();
                     line.theme = p.getTheme();
                     line.tag = SetUtils.tag(p, v, f);
@@ -67,7 +67,7 @@ public class ExportParquet {
             if (s != null) {
                 for (String v : s.split(",")) {
                     if (!v.isBlank()) {
-                        result.add(v);
+                        result.add(v.trim());
                     }
                 }
             }

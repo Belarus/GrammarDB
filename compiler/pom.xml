@@ -11,6 +11,7 @@
 
 	<artifactId>linguistics.grammardb.compiler</artifactId>
 	<packaging>maven-plugin</packaging>
+	<name>GrammarDB export plugins</name>
 
 	<properties>
 		<maven.deploy.skip>true</maven.deploy.skip>

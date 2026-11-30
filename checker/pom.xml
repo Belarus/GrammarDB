@@ -10,6 +10,7 @@
 	</parent>
 
 	<artifactId>linguistics.grammardb.checker</artifactId>
+	<name>GrammarDB checker</name>
 
 	<dependencies>
 		<dependency>

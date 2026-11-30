@@ -91,7 +91,7 @@ public class GrammarFinder {
     }
 
     private void putToFan(Fan f) {
-        String key = f.getS().replace("+", "").toLowerCase();
+        String key = f.getS().replace(StressUtils.STRESS_CHAR + "", "").toLowerCase();
         synchronized (fan) {
             String prev = fan.put(key, f.getValue());
             if (prev != null && !prev.equals(f.getValue())) {

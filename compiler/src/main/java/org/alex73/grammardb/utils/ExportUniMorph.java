@@ -92,8 +92,8 @@ public class ExportUniMorph {
                     default:
                         throw new RuntimeException("Wrong UniMorph POS: " + pos);
                     }
-                    groups = List.of(FEATURE_CASE, FEATURE_NUMBER, FEATURE_GENDER, FEATURE_TENSE, FEATURE_ASPECT, FEATURE_VOICE, FEATURE_COMPARISON,
-                            FEATURE_ANIMACY, FEATURE_ANIMACY_OPTIONS, FEATURE_PERSON);
+//                    groups = List.of(FEATURE_CASE, FEATURE_NUMBER, FEATURE_GENDER, FEATURE_TENSE, FEATURE_ASPECT, FEATURE_VOICE, FEATURE_COMPARISON,
+//                            FEATURE_ANIMACY, FEATURE_ANIMACY_OPTIONS, FEATURE_PERSON);
                     String features = groups.stream().map(f -> f.apply(tag, form)).filter(s -> s != null).collect(Collectors.joining(";"))
                             .replace("ANIM;ANIM", "ANIM").replace("INAN;INAN", "INAN");
                     String line = v.getLemma() + "\t" + form.getValue() + "\t" + pos + (features.isEmpty() ? "" : (";" + features)) + "\n";

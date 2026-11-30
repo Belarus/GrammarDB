@@ -42,7 +42,7 @@
     </modules>
 
     <properties>
-        <revision>1.11.0-SNAPSHOT</revision>
+        <revision>1.12.0-SNAPSHOT</revision>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.debug>true</maven.compiler.debug>

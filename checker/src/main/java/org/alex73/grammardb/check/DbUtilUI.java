@@ -39,9 +39,6 @@ public class DbUtilUI {
         panel.btnSort.addActionListener(l -> {
             UI.call(SORT);
         });
-        panel.btnMakeCache.addActionListener(l -> {
-            UI.call(MAKE_CACHE);
-        });
     }
 
     static String backup() throws Exception {
@@ -86,15 +83,6 @@ public class DbUtilUI {
                 ex.printStackTrace(new PrintWriter(s));
                 System.out.println("Памылка: " + ex + "\n" + s);
             }
-        }
-    };
-    protected static Exec MAKE_CACHE = new Exec() {
-        public void execute() throws Exception {
-            System.out.println("Чытаем граматычную базу...");
-            GrammarDB2 db = GrammarDB2.initializeFromDir("data/");
-            System.out.println("Запісваем кэш...");
-            db.makeCache(".");
-            System.out.println("Зроблена");
         }
     };
 }

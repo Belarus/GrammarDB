@@ -78,9 +78,6 @@ public class ExportDatabase extends AbstractMojo {
         });
         removeEmpty(db.getAllParadigms());
         GrammarDBSaver.sortAndStore(db, exportDirPath.toAbsolutePath().toString());
-
-        System.out.println("Запісваем кэш у " + exportDirPath.resolve("cache/").toAbsolutePath() + "...");
-        db.makeCache(exportDirPath.resolve("binary-cache/").toAbsolutePath().toString());
     }
 
     static void deleteDirectory(Path d) throws IOException {

@@ -5,12 +5,8 @@ import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileFilter;
 import java.io.FileInputStream;
-import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -24,16 +20,8 @@ import java.util.zip.GZIPInputStream;
 
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.Unmarshaller;
-
-import org.alex73.grammardb.structures.Form;
-import org.alex73.grammardb.structures.Paradigm;
-import org.alex73.grammardb.structures.Variant;
-import org.alex73.grammardb.structures.Wordlist;
+import org.alex73.grammardb.structures.*;
 import org.alex73.grammardb.themes.Theme;
-
-import com.esotericsoftware.kryo.Kryo;
-import com.esotericsoftware.kryo.io.Input;
-import com.esotericsoftware.kryo.io.Output;
 
 public class GrammarDB2 {
     public static final String THEMES_FILE = "themes.txt";
@@ -57,49 +45,10 @@ public class GrammarDB2 {
         return allParadigms;
     }
 
-    public static GrammarDB2 initializeFromJar() throws Exception {
-        long be = System.currentTimeMillis();
-        GrammarDB2 r = null;
-        try (InputStream in = GrammarDB2.class.getResourceAsStream("/GrammarDB.cache")) {
-            if (in != null) {
-                Input input = new Input(in, 65536);
-                r = loadFromCache(input);
-            }
-        }
-        if (r == null) {
-            throw new Exception("There is no /GrammarDB.cache in classpath. Probably you need to import 'io.github.belarus:linguistics.grammardb.data.cache' maven jar");
-        }
-        long af = System.currentTimeMillis();
-        System.out.println("GrammarDB deserialization time: " + (af - be) + "ms");
-        return r;
-    }
-
-    public static GrammarDB2 empty() {
-        return new GrammarDB2();
-    }
-
     public static GrammarDB2 initializeFromDir(String dir) throws Exception {
         File[] forLoads = getFilesForLoad(new File(dir));
         GrammarDB2 r = new GrammarDB2(forLoads);
         return r;
-    }
-
-    public static GrammarDB2 initializeFromFile(File file) throws Exception {
-        GrammarDB2 r = new GrammarDB2(file);
-        return r;
-    }
-
-    public void makeCache(String dir) throws IOException {
-        Path cacheFile = Paths.get(dir).resolve("GrammarDB.cache");
-
-        Files.createDirectories(cacheFile.getParent());
-        long be = System.currentTimeMillis();
-        Kryo kryo = new Kryo();
-        try (Output output = new Output(Files.newOutputStream(cacheFile), 65536)) {
-            kryo.writeObject(output, this);
-        }
-        long af = System.currentTimeMillis();
-        System.out.println("GrammarDB serialization time: " + (af - be) + "ms");
     }
 
     /**
@@ -125,11 +74,6 @@ public class GrammarDB2 {
          */
         Arrays.sort(result);
         return result;
-    }
-
-    private static GrammarDB2 loadFromCache(Input input) throws Exception {
-        Kryo kryo = new Kryo();
-        return kryo.readObject(input, GrammarDB2.class);
     }
 
     private void addTheme(String part, String theme) {
@@ -175,6 +119,10 @@ public class GrammarDB2 {
                 f.setValue(optimizeString(fix(f.getValue())));
                 f.setSlouniki(optimizeString(f.getSlouniki()));
                 f.setPravapis(optimizeString(f.getPravapis()));
+            }
+            for(Fan fa : v.getFan()) {
+                fa.setS(optimizeString(fix(fa.getS())));
+                fa.setValue(optimizeString(fa.getValue()));
             }
         }
     }

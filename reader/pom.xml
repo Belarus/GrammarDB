@@ -15,15 +15,14 @@
 
 	<dependencies>
 		<dependency>
+			<groupId>io.github.belarus</groupId>
+			<artifactId>linguistics.grammardb.common</artifactId>
+			<version>${project.version}</version>
+		</dependency>
+		<dependency>
 			<groupId>org.glassfish.jaxb</groupId>
 			<artifactId>jaxb-runtime</artifactId>
 			<version>4.0.9</version>
-			<scope>compile</scope>
-		</dependency>
-		<dependency>
-			<groupId>com.esotericsoftware</groupId>
-			<artifactId>kryo</artifactId>
-			<version>3.0.3</version>
 			<scope>compile</scope>
 		</dependency>
 		<dependency>

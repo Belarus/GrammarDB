@@ -16,13 +16,6 @@
 		<maven.deploy.skip>true</maven.deploy.skip>
 	</properties>
 
-	<repositories>
-		<repository>
-			<id>LanguageTool</id>
-			<url>https://repo.languagetool.org/artifactory/languagetool-os-release/</url>
-		</repository>
-	</repositories>
-
 	<dependencies>
 		<dependency>
 			<groupId>io.github.belarus</groupId>

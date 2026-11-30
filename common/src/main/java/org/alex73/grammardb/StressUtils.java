@@ -11,7 +11,7 @@ import java.util.List;
  */
 public class StressUtils {
 
-    public static char STRESS_CHAR = GrammarDB2.pravilny_nacisk;
+    public static char STRESS_CHAR = '\u0301';
     public static String STRESS_CHARS = "+\u0301\u00b4";
 
     public static final String HALOSNYJA = "ёуеыаоэяіюЁУЕЫАОЭЯІЮ";

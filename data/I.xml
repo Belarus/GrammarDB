@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Wordlist>
     <Paradigm pdgId="1104206" lemma="а+" tag="I" govern="+A, +L">
-        <Variant id="a" lemma="а+" pravapis="A1957,A2008">
+        <Variant id="a" lemma="а+" pravapis="A1957,A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,krapivabr2012,tsbm1984">а+</Form>
         </Variant>
     </Paradigm>
@@ -67,7 +67,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104212" lemma="акрамя+" tag="I" govern="+G">
-        <Variant id="a" lemma="акрамя+" slouniki="piskunou2012:11708" pravapis="A1957, A2008">
+        <Variant id="a" lemma="акрамя+" slouniki="piskunou2012:11708" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">акрамя+</Form>
         </Variant>
     </Paradigm>
@@ -82,7 +82,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1198102" lemma="а-ля+" tag="I">
-        <Variant id="a" lemma="а-ля+" pravapis="A1957,A2008">
+        <Variant id="a" lemma="а-ля+" pravapis="A1957,A2008" prystauki="">
             <Form tag="" slouniki="krapivabr2012">а-ля+</Form>
         </Variant>
     </Paradigm>
@@ -92,7 +92,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104214" lemma="апрача+" tag="I" govern="+G">
-        <Variant id="a" lemma="апрача+" slouniki="piskunou2012:15537" pravapis="A1957, A2008">
+        <Variant id="a" lemma="апрача+" slouniki="piskunou2012:15537" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">апрача+</Form>
         </Variant>
     </Paradigm>
@@ -102,12 +102,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160128" lemma="апры+ч" tag="I" govern="+G" regulation="add">
-        <Variant id="a" lemma="апры+ч" pravapis="">
+        <Variant id="a" lemma="апры+ч" pravapis="" prystauki="">
             <Form tag="">апры+ч</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159890" lemma="асо+бна ад" tag="I" govern="+G" regulation="add">
-        <Variant id="a" lemma="асо+бна ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="асо+бна ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">асо+бна ад</Form>
         </Variant>
     </Paradigm>
@@ -117,29 +117,29 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104217" lemma="блі+з" tag="I" govern="+G">
-        <Variant id="a" lemma="блі+з" slouniki="piskunou2012:25397" pravapis="A2008">
+        <Variant id="a" lemma="блі+з" slouniki="piskunou2012:25397" pravapis="A2008" prystauki="">
             <Form tag="" slouniki="sbm2012">блі+з</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104218" lemma="блі+зка" tag="I" govern="+G">
-        <Variant id="a" lemma="блі+зка" pravapis="A1957, A2008">
+        <Variant id="a" lemma="блі+зка" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984,sbm2012,krapivabr2012">блі+зка</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159906" lemma="блі+зка ад" tag="I" govern="+G" regulation="add">
-        <Variant id="a" lemma="блі+зка ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="блі+зка ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">блі+зка ад</Form>
             <Form tag="">бліжэ+й ад</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159905" lemma="блі+зка да" tag="I" govern="+G" regulation="add">
-        <Variant id="a" lemma="блі+зка да" pravapis="A1957, A2008">
+        <Variant id="a" lemma="блі+зка да" pravapis="A1957, A2008" prystauki="">
             <Form tag="">блі+зка да</Form>
             <Form tag="">бліжэ+й да</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159903" lemma="блі+зка к" tag="I" govern="+D" regulation="add">
-        <Variant id="a" lemma="блі+зка к" pravapis="A1957, A2008">
+        <Variant id="a" lemma="блі+зка к" pravapis="A1957, A2008" prystauki="">
             <Form tag="">блі+зка к</Form>
             <Form tag="">бліжэ+й к</Form>
         </Variant>
@@ -151,7 +151,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159913" lemma="блі+зка ля" tag="I" govern="+G">
-        <Variant id="a" lemma="блі+зка ля" pravapis="A1957, A2008">
+        <Variant id="a" lemma="блі+зка ля" pravapis="A1957, A2008" prystauki="">
             <Form tag="">блі+зка ля</Form>
             <Form tag="">бліжэ+й ля</Form>
         </Variant>
@@ -169,15 +169,15 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160016" lemma="блі+зу" tag="I" govern="+G" regulation="add">
-        <Variant id="a" lemma="блі+зу" slouniki="piskunou2012:25429" pravapis="A1957,A2008">
+        <Variant id="a" lemma="блі+зу" slouniki="piskunou2012:25429" pravapis="A1957,A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984">блі+зу</Form>
         </Variant>
-        <Variant id="b" lemma="блізу+" pravapis="A1957,A2008">
+        <Variant id="b" lemma="блізу+" pravapis="A1957,A2008" prystauki="">
             <Form tag="">блізу+</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1138991" lemma="ва+" tag="I" govern="+G, +A, +L">
-        <Variant id="a" lemma="ва+" pravapis="A2008">
+        <Variant id="a" lemma="ва+" pravapis="A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,tsbm1984,krapivabr2012">ва+</Form>
         </Variant>
     </Paradigm>
@@ -198,7 +198,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160109" lemma="во+даль ад" tag="I" govern="+G">
-        <Variant id="a" lemma="во+даль ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="во+даль ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">во+даль ад</Form>
         </Variant>
     </Paradigm>
@@ -213,12 +213,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160015" lemma="во+ддаль ад" tag="I" govern="+G">
-        <Variant id="a" lemma="во+ддаль ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="во+ддаль ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">во+ддаль ад</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1299891" lemma="во+дле" tag="I">
-        <Variant id="a" lemma="во+дле" slouniki="piskunou2012:33328" pravapis="A2008">
+        <Variant id="a" lemma="во+дле" slouniki="piskunou2012:33328" pravapis="A2008" prystauki="">
             <Form tag="">во+дле</Form>
         </Variant>
     </Paradigm>
@@ -268,7 +268,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104223" lemma="гле+дзячы па" tag="I" govern="+I">
-        <Variant id="a" lemma="гле+дзячы па" pravapis="A1957, A2008">
+        <Variant id="a" lemma="гле+дзячы па" pravapis="A1957, A2008" prystauki="">
             <Form tag="">гле+дзячы па</Form>
         </Variant>
     </Paradigm>
@@ -323,17 +323,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104226" lemma="дзе+ля" tag="I" govern="+G">
-        <Variant id="a" lemma="дзе+ля" slouniki="piskunou2012:52202" pravapis="A1957, A2008">
+        <Variant id="a" lemma="дзе+ля" slouniki="piskunou2012:52202" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">дзе+ля</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104227" lemma="дзя+куючы" tag="I" govern="+D">
-        <Variant id="a" lemma="дзя+куючы" slouniki="piskunou2012:52848" pravapis="A1957, A2008">
+        <Variant id="a" lemma="дзя+куючы" slouniki="piskunou2012:52848" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,krapivabr2012">дзя+куючы</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104228" lemma="для+" tag="I" govern="+G">
-        <Variant id="a" lemma="для+" slouniki="piskunou2012:53134" pravapis="A1957, A2008">
+        <Variant id="a" lemma="для+" slouniki="piskunou2012:53134" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,krapivabr2012">для+</Form>
         </Variant>
     </Paradigm>
@@ -554,26 +554,26 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104251" lemma="к" tag="I" govern="+D">
-        <Variant id="a" lemma="к" pravapis="A2008">
+        <Variant id="a" lemma="к" pravapis="A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,krapivabr2012">к</Form>
         </Variant>
-        <Variant id="b" lemma="ка+" slouniki="piskunou2012:76768" pravapis="A1957, A2008">
+        <Variant id="b" lemma="ка+" slouniki="piskunou2012:76768" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,sbm2012">ка+</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104252" lemma="каля+" tag="I" govern="+G">
-        <Variant id="a" lemma="каля+" slouniki="piskunou2012:78227" pravapis="A1957, A2008">
+        <Variant id="a" lemma="каля+" slouniki="piskunou2012:78227" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">каля+</Form>
         </Variant>
-        <Variant id="b" lemma="ля+" pravapis="A1957, A2008">
+        <Variant id="b" lemma="ля+" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">ля+</Form>
         </Variant>
-        <Variant id="c" lemma="ла+">
+        <Variant id="c" lemma="ла+" prystauki="">
             <Form tag="" type="nonstandard">ла+</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104253" lemma="канча+ючы" tag="I" govern="+I">
-        <Variant id="a" lemma="канча+ючы" pravapis="A1957, A2008">
+        <Variant id="a" lemma="канча+ючы" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984">канча+ючы</Form>
         </Variant>
     </Paradigm>
@@ -588,7 +588,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160066" lemma="кру+г" tag="I" govern="+G">
-        <Variant id="a" lemma="кру+г" pravapis="A1957,A2008">
+        <Variant id="a" lemma="кру+г" pravapis="A1957,A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">кру+г</Form>
         </Variant>
     </Paradigm>
@@ -608,17 +608,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1299899" lemma="кшта+лту" tag="I">
-        <Variant id="a" lemma="кшта+лту" slouniki="piskunou2012:88915" pravapis="A2008">
+        <Variant id="a" lemma="кшта+лту" slouniki="piskunou2012:88915" pravapis="A2008" prystauki="">
             <Form tag="">кшта+лту</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1299900" lemma="левабо+ч" tag="I">
-        <Variant id="a" lemma="левабо+ч" slouniki="piskunou2012:90192" pravapis="A2008">
+        <Variant id="a" lemma="левабо+ч" slouniki="piskunou2012:90192" pravapis="A2008" prystauki="">
             <Form tag="">левабо+ч</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1138994" lemma="ля+" tag="I" govern="+G">
-        <Variant id="a" lemma="ля+" pravapis="A1957, A2008">
+        <Variant id="a" lemma="ля+" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">ля+</Form>
         </Variant>
     </Paradigm>
@@ -628,7 +628,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104256" lemma="мі+ма" tag="I" govern="+G, *A">
-        <Variant id="a" lemma="мі+ма" pravapis="A1957, A2008">
+        <Variant id="a" lemma="мі+ма" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">мі+ма</Form>
         </Variant>
     </Paradigm>
@@ -1246,7 +1246,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1139010" lemma="ніжэ+й" tag="I" govern="+G">
-        <Variant id="a" lemma="ніжэ+й" pravapis="A1957, A2008">
+        <Variant id="a" lemma="ніжэ+й" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">ніжэ+й</Form>
         </Variant>
     </Paradigm>
@@ -1266,7 +1266,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104277" lemma="па+" tag="I" govern="+D, +A, +L">
-        <Variant id="a" lemma="па+" slouniki="piskunou2012:118636" pravapis="A2008">
+        <Variant id="a" lemma="па+" slouniki="piskunou2012:118636" pravapis="A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,krapivabr2012">па+</Form>
         </Variant>
     </Paradigm>
@@ -1349,7 +1349,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160069" lemma="па лі+ніі" tag="I" govern="+G">
-        <Variant id="a" lemma="па лі+ніі" pravapis="A1957, A2008">
+        <Variant id="a" lemma="па лі+ніі" pravapis="A1957, A2008" prystauki="">
             <Form tag="">па лі+ніі</Form>
         </Variant>
     </Paradigm>
@@ -1394,12 +1394,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159949" lemma="па по+ваду" tag="I" govern="+G">
-        <Variant id="a" lemma="па по+ваду" pravapis="A1957, A2008">
+        <Variant id="a" lemma="па по+ваду" pravapis="A1957, A2008" prystauki="">
             <Form tag="">па по+ваду</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160039" lemma="па пыта+нню" tag="I" govern="+G">
-        <Variant id="a" lemma="па пыта+нню" pravapis="A1957, A2008">
+        <Variant id="a" lemma="па пыта+нню" pravapis="A1957, A2008" prystauki="">
             <Form tag="">па пыта+нню</Form>
         </Variant>
     </Paradigm>
@@ -1501,12 +1501,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104278" lemma="па шляху+" tag="I" govern="+G">
-        <Variant id="a" lemma="па шляху+" pravapis="A1957, A2008">
+        <Variant id="a" lemma="па шляху+" pravapis="A1957, A2008" prystauki="">
             <Form tag="">па шляху+</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104279" lemma="па шляху+ да" tag="I" govern="+G">
-        <Variant id="a" lemma="па шляху+ да" pravapis="A1957, A2008">
+        <Variant id="a" lemma="па шляху+ да" pravapis="A1957, A2008" prystauki="">
             <Form tag="">па шляху+ да</Form>
         </Variant>
     </Paradigm>
@@ -1568,7 +1568,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1299905" lemma="по+дле" tag="I">
-        <Variant id="a" lemma="по+дле" slouniki="piskunou2012:146329" pravapis="A2008">
+        <Variant id="a" lemma="по+дле" slouniki="piskunou2012:146329" pravapis="A2008" prystauki="">
             <Form tag="">по+дле</Form>
         </Variant>
     </Paradigm>
@@ -1658,22 +1658,22 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160101" lemma="про+ці" tag="I" govern="+G">
-        <Variant id="a" lemma="про+ці" pravapis="A1957, A2008">
+        <Variant id="a" lemma="про+ці" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984,sbm2012,krapivabr2012">про+ці</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159985" lemma="про+ціў" tag="I" govern="+G">
-        <Variant id="a" lemma="про+ціў" pravapis="A1957, A2008">
+        <Variant id="a" lemma="про+ціў" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,krapivabr2012">про+ціў</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160067" lemma="про+ць" tag="I" govern="+G">
-        <Variant id="a" lemma="про+ць" pravapis="">
+        <Variant id="a" lemma="про+ць" pravapis="" prystauki="">
             <Form tag="">про+ць</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160062" lemma="про+ч" tag="I" govern="+G">
-        <Variant id="a" lemma="про+ч" pravapis="">
+        <Variant id="a" lemma="про+ч" pravapis="" prystauki="">
             <Form tag="">про+ч</Form>
         </Variant>
     </Paradigm>
@@ -1708,12 +1708,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159944" lemma="раўнале+жна з" tag="I" govern="+I">
-        <Variant id="a" lemma="раўнале+жна з" pravapis="A1957, A2008">
+        <Variant id="a" lemma="раўнале+жна з" pravapis="A1957, A2008" prystauki="">
             <Form tag="">раўнале+жна з</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159987" lemma="ро+ўна" tag="I" govern="+D">
-        <Variant id="a" lemma="ро+ўна" pravapis="A1957, A2008">
+        <Variant id="a" lemma="ро+ўна" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">ро+ўна</Form>
         </Variant>
     </Paradigm>
@@ -1839,7 +1839,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160005" lemma="таму+" tag="I" govern="+A">
-        <Variant id="a" lemma="таму+" pravapis="A1957, A2008">
+        <Variant id="a" lemma="таму+" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">таму+</Form>
         </Variant>
     </Paradigm>
@@ -1849,43 +1849,43 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1198109" lemma="то+-бок" tag="I" govern="+A">
-        <Variant id="a" lemma="то+-бок" pravapis="A1957,A2008">
+        <Variant id="a" lemma="то+-бок" pravapis="A1957,A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984,sbm2012">то+-бок</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104314" lemma="у" tag="I" govern="+G, +A, +L">
-        <Variant id="a" lemma="у" pravapis="A1957,A2008,A2008">
+        <Variant id="a" lemma="у" pravapis="A1957,A2008,A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,krapivabr2012">у</Form>
         </Variant>
-        <Variant id="b" lemma="ва" pravapis="A1957,A2008,A2008">
+        <Variant id="b" lemma="ва" pravapis="A1957,A2008,A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,tsblm1996,tsbm1984,krapivabr2012">ва</Form>
         </Variant>
-        <Variant id="c" lemma="ува" slouniki="piskunou2012:193589" pravapis="A1957,A2008,A2008">
+        <Variant id="c" lemma="ува" slouniki="piskunou2012:193589" pravapis="A1957,A2008,A2008" prystauki="">
             <Form tag="" slouniki="sbm2012,krapivabr2012,tsbm1984,tsblm1996">ува</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159955" lemma="у аб'ё+ме" tag="I" govern="+G">
-        <Variant id="a" lemma="у аб'ё+ме" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у аб'ё+ме" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у аб'ё+ме</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104316" lemma="у адка+з на" tag="I" govern="+A">
-        <Variant id="a" lemma="у адка+з на" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адка+з на" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адка+з на</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104317" lemma="у адно+сінах" tag="I" govern="+G">
-        <Variant id="a" lemma="у адно+сінах" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адно+сінах" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адно+сінах</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104318" lemma="у адно+сінах да" tag="I" govern="+G">
-        <Variant id="a" lemma="у адно+сінах да" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адно+сінах да" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адно+сінах да</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159901" lemma="у адпаве+днасці з" tag="I" govern="+I">
-        <Variant id="a" lemma="у адпаве+днасці з" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адпаве+днасці з" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адпаве+днасці з</Form>
         </Variant>
     </Paradigm>
@@ -1895,27 +1895,27 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104321" lemma="у адро+зненне ад" tag="I" govern="+G">
-        <Variant id="a" lemma="у адро+зненне ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адро+зненне ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адро+зненне ад</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160120" lemma="у адсу+тнасці" tag="I" govern="+G">
-        <Variant id="a" lemma="у адсу+тнасці" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у адсу+тнасці" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у адсу+тнасці</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160063" lemma="у асо+бе" tag="I" govern="+G">
-        <Variant id="a" lemma="у асо+бе" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у асо+бе" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у асо+бе</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160068" lemma="у баку+ ад" tag="I" govern="+G">
-        <Variant id="a" lemma="у баку+ ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у баку+ ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у баку+ ад</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159977" lemma="у барацьбе+ за" tag="I" govern="+A">
-        <Variant id="a" lemma="у барацьбе+ за" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у барацьбе+ за" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у барацьбе+ за</Form>
         </Variant>
     </Paradigm>
@@ -1925,17 +1925,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159918" lemma="у ва" tag="I" govern="+G, +A, +L">
-        <Variant id="a" lemma="у ва" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у ва" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у ва</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1139017" lemma="уво+ддалі" tag="I" govern="+G">
-        <Variant id="a" lemma="уво+ддалі" pravapis="A1957, A2008">
+        <Variant id="a" lemma="уво+ддалі" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsbm1984,sbm2012">уво+ддалі</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159953" lemma="уво+ддалі ад" tag="I" govern="+G">
-        <Variant id="a" lemma="уво+ддалі ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="уво+ддалі ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">уво+ддалі ад</Form>
         </Variant>
     </Paradigm>
@@ -1945,12 +1945,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104322" lemma="у вы+ніку" tag="I" govern="+G">
-        <Variant id="a" lemma="у вы+ніку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у вы+ніку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у вы+ніку</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159997" lemma="у вы+падку" tag="I" govern="+G">
-        <Variant id="a" lemma="у вы+падку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у вы+падку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у вы+падку</Form>
         </Variant>
     </Paradigm>
@@ -1965,7 +1965,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160030" lemma="углы+б ад" tag="I" govern="+G">
-        <Variant id="a" lemma="углы+б ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="углы+б ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">углы+б ад</Form>
         </Variant>
     </Paradigm>
@@ -1980,32 +1980,32 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160061" lemma="удаго+н за" tag="I" govern="+I">
-        <Variant id="a" lemma="удаго+н за" pravapis="A1957, A2008">
+        <Variant id="a" lemma="удаго+н за" pravapis="A1957, A2008" prystauki="">
             <Form tag="">удаго+н за</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159989" lemma="удаго+нку" tag="I" govern="+D" regulation="add">
-        <Variant id="a" lemma="удаго+нку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="удаго+нку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">удаго+нку</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159958" lemma="удаго+нку за" tag="I" govern="+I">
-        <Variant id="a" lemma="удаго+нку за" pravapis="A1957, A2008">
+        <Variant id="a" lemma="удаго+нку за" pravapis="A1957, A2008" prystauki="">
             <Form tag="">удаго+нку за</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159995" lemma="удо+ль" tag="I" govern="+G">
-        <Variant id="a" lemma="удо+ль" pravapis="">
+        <Variant id="a" lemma="удо+ль" pravapis="" prystauki="">
             <Form tag="">удо+ль</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1139018" lemma="удо+ўж" tag="I" govern="+G">
-        <Variant id="a" lemma="удо+ўж" pravapis="A1957, A2008">
+        <Variant id="a" lemma="удо+ўж" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">удо+ўж</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159990" lemma="у зале+жнасці ад" tag="I" govern="+G">
-        <Variant id="a" lemma="у зале+жнасці ад" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у зале+жнасці ад" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у зале+жнасці ад</Form>
         </Variant>
     </Paradigm>
@@ -2055,7 +2055,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159963" lemma="у інтарэ+сах" tag="I" govern="+G">
-        <Variant id="a" lemma="у інтарэ+сах" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у інтарэ+сах" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у інтарэ+сах</Form>
         </Variant>
     </Paradigm>
@@ -2065,17 +2065,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159992" lemma="у кіру+нку" tag="I" govern="+G">
-        <Variant id="a" lemma="у кіру+нку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у кіру+нку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у кіру+нку</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159893" lemma="у кіру+нку да" tag="I" govern="+G">
-        <Variant id="a" lemma="у кіру+нку да" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у кіру+нку да" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у кіру+нку да</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104339" lemma="уключа+ючы" tag="I" govern="+A">
-        <Variant id="a" lemma="уключа+ючы" pravapis="A1957, A2008">
+        <Variant id="a" lemma="уключа+ючы" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,sbm2012">уключа+ючы</Form>
         </Variant>
     </Paradigm>
@@ -2090,7 +2090,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104325" lemma="у лі+ку" tag="I" govern="+G">
-        <Variant id="a" lemma="у лі+ку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у лі+ку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у лі+ку</Form>
         </Variant>
     </Paradigm>
@@ -2105,17 +2105,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1159982" lemma="у напра+мку" tag="I" govern="+G">
-        <Variant id="a" lemma="у напра+мку" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у напра+мку" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у напра+мку</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160116" lemma="у напра+мку да" tag="I" govern="+G">
-        <Variant id="a" lemma="у напра+мку да" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у напра+мку да" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у напра+мку да</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1139021" lemma="уну+тр" tag="I" govern="+G">
-        <Variant id="a" lemma="уну+тр" pravapis="A1957, A2008">
+        <Variant id="a" lemma="уну+тр" pravapis="A1957, A2008" prystauki="">
             <Form tag="" slouniki="tsblm1996,tsbm1984,sbm2012,krapivabr2012">уну+тр</Form>
         </Variant>
     </Paradigm>
@@ -2130,7 +2130,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104327" lemma="у параўна+нні з" tag="I" govern="+I">
-        <Variant id="a" lemma="у параўна+нні з" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у параўна+нні з" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у параўна+нні з</Form>
         </Variant>
     </Paradigm>
@@ -2140,7 +2140,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160119" lemma="упе+рад за" tag="I" govern="+A">
-        <Variant id="a" lemma="упе+рад за" pravapis="A1957, A2008">
+        <Variant id="a" lemma="упе+рад за" pravapis="A1957, A2008" prystauki="">
             <Form tag="">упе+рад за</Form>
         </Variant>
     </Paradigm>
@@ -2165,17 +2165,17 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160011" lemma="у ра+мках" tag="I" govern="+G">
-        <Variant id="a" lemma="у ра+мках" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у ра+мках" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у ра+мках</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104329" lemma="у саю+зе з" tag="I" govern="+I">
-        <Variant id="a" lemma="у саю+зе з" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у саю+зе з" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у саю+зе з</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104328" lemma="у сі+лу" tag="I" govern="+G">
-        <Variant id="a" lemma="у сі+лу" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у сі+лу" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у сі+лу</Form>
         </Variant>
     </Paradigm>
@@ -2185,7 +2185,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1160132" lemma="у сла+ву" tag="I" govern="+G">
-        <Variant id="a" lemma="у сла+ву" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у сла+ву" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у сла+ву</Form>
         </Variant>
     </Paradigm>
@@ -2205,7 +2205,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104331" lemma="у су+вязі з" tag="I" govern="+I">
-        <Variant id="a" lemma="у су+вязі з" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у су+вязі з" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у су+вязі з</Form>
         </Variant>
     </Paradigm>
@@ -2221,7 +2221,7 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104332" lemma="у сэ+нсе" tag="I" govern="+G">
-        <Variant id="a" lemma="у сэ+нсе" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у сэ+нсе" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у сэ+нсе</Form>
         </Variant>
     </Paradigm>
@@ -2241,12 +2241,12 @@
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104334" lemma="у ча+се" tag="I" govern="+G">
-        <Variant id="a" lemma="у ча+се" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у ча+се" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у ча+се</Form>
         </Variant>
     </Paradigm>
     <Paradigm pdgId="1104335" lemma="у часы+" tag="I" govern="+G">
-        <Variant id="a" lemma="у часы+" pravapis="A1957, A2008">
+        <Variant id="a" lemma="у часы+" pravapis="A1957, A2008" prystauki="">
             <Form tag="">у часы+</Form>
         </Variant>
     </Paradigm>

@@ -899,6 +899,12 @@ public class CheckGrammarDB {
     static final Set<String> KNOWN_PRAVAPIS = new HashSet<>(Arrays.asList("A1933", "A1957", "A2008", "T1929", "K2005"));
 
     void checkSlounikPravapis(Paradigm p, Variant v) {
+        if (v.getSlouniki()!=null) {
+            v.setSlouniki(v.getSlouniki().replaceAll("\\s+", ""));
+        }
+        if (v.getPravapis()!=null) {
+            v.setPravapis(v.getPravapis().replaceAll("\\s+", ""));
+        }
         Set<String> slv = SetUtils.getSlouniki(v.getSlouniki()).keySet();
         slv.removeAll(KNOWN_SLOUNIKI);
         if (!slv.isEmpty()) {
@@ -908,6 +914,12 @@ public class CheckGrammarDB {
             throw new KnownError("2_nieviadomyja_pravapisy", "Невядомы правапіс ў " + v.getPravapis());
         }
         for (Form f : v.getForm()) {
+            if (f.getSlouniki()!=null) {
+                f.setSlouniki(f.getSlouniki().replaceAll("\\s+", ""));
+            }
+            if (f.getPravapis()!=null) {
+                f.setPravapis(f.getPravapis().replaceAll("\\s+", ""));
+            }
             Set<String> slf = SetUtils.getSlouniki(f.getSlouniki()).keySet();
             slf.removeAll(KNOWN_SLOUNIKI);
             if (!slf.isEmpty()) {

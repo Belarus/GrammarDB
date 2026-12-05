@@ -4,13 +4,14 @@
 # Dictionary was exported from Belarusian Grammar Database (https://bnkorpus.info/grammar.html)
 # by Aleś Bułojčyk <alex73mail@gmail.com>, Uładzimir Koščanka <koshul@gmail.com>
 #
-# This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
+# This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License
+# or GNU Lesser General Public License v3.0.
 #
 
 fsa.dict.separator=+
 fsa.dict.encoding=utf-8
 fsa.dict.encoder=none
 fsa.dict.speller.locale=be_BY
-fsa.dict.license=CC BY-SA 4.0
+fsa.dict.license=CC BY-SA 4.0 or LGPLv3
 fsa.dict.author=Aleś Bułojčyk <alex73mail@gmail.com>, Uładzimir Koščanka <koshul@gmail.com>
 fsa.dict.created=2023-09-25
